@@ -11,6 +11,10 @@
     <img src="https://img.shields.io/badge/🤖_JARVIS_AI-LIVE_APP-7C3AED?style=for-the-badge&logo=probot&logoColor=white" alt="Jarvis AI App" />
   </a>
   &nbsp;&nbsp;
+  <a href="https://spinroom-nbhz.onrender.com/" target="_blank">
+    <img src="https://img.shields.io/badge/🏓_SPINROOM-PLAY_NOW-38BDF8?style=for-the-badge&logo=gamepad&logoColor=white" alt="SpinRoom Game" />
+  </a>
+  &nbsp;&nbsp;
   <a href="mailto:contact.asutaypoyraz@gmail.com">
     <img src="https://img.shields.io/badge/📧_CONTACT-D93829?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Email" />
   </a>
